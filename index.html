@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <title>SW2: Grade calculator</title>
+</head>
+<body>
+<center>
+    <h1>Student Grade Calculator</h1>
+    <form>
+          <form>
+        <input type="text" id="input1" placeholder="First-name">
+        <br>
+        <input type="text" id="input2" placeholder="Last-name">
+        <br>
+    
+
+    <h2>Enter your  grades:</h2>
+        <label>Math</label>
+         <input type="number" id="Math" placeholder="">
+        <br>
+
+        <label>English</label>
+        <input type="number" id="English" placeholder="">
+
+        <label>ICT</label>
+        <input type="number" id="ICT" placeholder="">
+        <br>
+
+        <label>Science</label>
+        <input type="number" id="Science" placeholder="">
+
+        <label>Filipino</label>
+        <input type="number" id="Filipino" placeholder="">
+        <br>
+
+        <label>PE</label>
+        <input type="number" id="PE" placeholder="">
+
+        <br><br>
+
+        <p>Calculate GWA:</p>
+     <input type="button" value="collect"
+        py-click="grades">
+    </form>
+
+    <div id="output" style="background-color: lavender; color: purple; font-family: Verdana, Geneva, Tahoma, sans-serif;">
+        
+    </div>
+
+</center>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
